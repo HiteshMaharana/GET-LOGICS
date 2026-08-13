@@ -1,0 +1,75 @@
+#----------------------------- On 'set' enter value and copy to another set -----------------------
+# s=set(map(int,input("Enter set num:").split()))
+# s2=set()        #empty set
+
+# for i in s:
+#     s2.add(i)           #adding new values on new 'set'
+# print("original set:",s)
+# print("After adding new set :",s2)
+
+
+
+
+# #--------------------- use all set operations ---------------------------------
+# s=set(map(int,input("Enter 1st set num:").split()))
+# s2=set(map(int,input("Enter 2nd set num:").split()))
+
+# print("Union is :", s.union(s2))
+# print("intersection:", s.intersection(s2))
+# print("Diffrence", s.difference(s2))
+# print("Diffrence", s.discard(s2))
+# print("Diffrence", s.issubset)
+
+
+
+
+#-------------------------------------- 2 diffrent set use & enter string then combine --------------------------------
+# s=set(map(int,input("Enter 1st set num:").split()))
+# s2=set(map(int,input("Enter 2nd set num:").split()))
+
+# s3=set()        #empty set , use for add the 2 sets
+
+# s3.update(s,s2)     # use for combine
+
+# print("Combine set is:", s3)
+
+
+
+
+#--------------------------- traspose of the matrix of n*n order -----------------
+# 123             147
+# 456       ->    258 
+# 789             369
+
+# r=int(input("Enter Row:"))
+# c=int(input("Enter Column:"))
+# l=[]
+# traspose=[]
+
+# for i in range(r):
+#     l2=[]
+#     for j in range(c):
+#         val=int(input(" enter numbers:"))
+#         l2.append(val)
+
+#     l.append(l2)
+
+
+# print("Actual Matrix !")
+# for i in l:
+#     for j in l2:
+#         print(j,end=" ")
+#     print()
+
+# print("Transpose matrix:")
+# for i in range(len(l[0])):
+#     l3=[]
+#     for j in range(len(l)):
+#         l3.append(l[j][i])
+#         traspose.append(l3)
+
+# for i in t:
+#     for j in i:
+#         print(j,end=" ")
+#     print()
+

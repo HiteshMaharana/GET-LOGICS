@@ -1,0 +1,5 @@
+s1=set(eval(input("Enter the first set: ")))
+s2=set(eval(input("Enter the second set: ")))
+s3=set()
+s3.update(s1,s2)
+print("The combined set is: ",s3)

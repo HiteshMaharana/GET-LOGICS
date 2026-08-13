@@ -1,0 +1,5 @@
+s1=set(eval(input("Enter the first set: ")))
+s2=set(eval(input("Enter the second set: ")))
+print("union:",s1.union(s2))
+print("intersection:",s1.intersection(s2))
+print("difference:",s1.difference(s2))
